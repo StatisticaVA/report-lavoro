@@ -2,23 +2,23 @@ anno,periodo,tipo,classe,ore
 2023,1,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2023,1,Ordinaria,Estrazione minerali metalliferi e non,0
 2023,1,Ordinaria,Legno,0
-2023,1,Ordinaria,Alimentari,41664
-2023,1,Ordinaria,Metallurgiche,252482
-2023,1,Ordinaria,Meccaniche,462762
-2023,1,Ordinaria,Tessili,262740
-2023,1,Ordinaria,Abbigliamento,41388
-2023,1,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",895416
+2023,1,Ordinaria,Alimentari,41665
+2023,1,Ordinaria,Metallurgiche,252488
+2023,1,Ordinaria,Meccaniche,462772
+2023,1,Ordinaria,Tessili,262745
+2023,1,Ordinaria,Abbigliamento,41392
+2023,1,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",895437
 2023,1,Ordinaria,"Pelli, cuoio e calzature",320
 2023,1,Ordinaria,Lavorazione minerali non metalliferi,0
-2023,1,Ordinaria,"Carta, stampa ed editoria",110656
+2023,1,Ordinaria,"Carta, stampa ed editoria",110662
 2023,1,Ordinaria,Installazione impianti per l'edilizia,3020
-2023,1,Ordinaria,"Energia elettrica, gas e acqua",302
+2023,1,Ordinaria,"Energia elettrica, gas e acqua",305
 2023,1,Ordinaria,Trasporti e comunicazioni,0
 2023,1,Ordinaria,Tabacchicoltura,0
 2023,1,Ordinaria,Servizi,0
 2023,1,Ordinaria,Varie,6448
-2023,1,Ordinaria,Industria edile,61344
-2023,1,Ordinaria,Artigianato edile,12922
+2023,1,Ordinaria,Industria edile,61536
+2023,1,Ordinaria,Artigianato edile,13007
 2023,1,Ordinaria,Industria lapidei,112
 2023,1,Ordinaria,Artigianato lapidei,0
 2023,1,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
@@ -26,8 +26,8 @@ anno,periodo,tipo,classe,ore
 2023,1,Straordinaria,Legno,0
 2023,1,Straordinaria,Alimentari,0
 2023,1,Straordinaria,Metallurgiche,0
-2023,1,Straordinaria,Meccaniche,174590
-2023,1,Straordinaria,Tessili,455928
+2023,1,Straordinaria,Meccaniche,174591
+2023,1,Straordinaria,Tessili,455929
 2023,1,Straordinaria,Abbigliamento,16640
 2023,1,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",0
 2023,1,Straordinaria,"Pelli, cuoio e calzature",0
@@ -41,7 +41,7 @@ anno,periodo,tipo,classe,ore
 2023,1,Straordinaria,Varie,0
 2023,1,Straordinaria,Commercio all'ingrosso,0
 2023,1,Straordinaria,Commercio al minuto,91866
-2023,1,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",414708
+2023,1,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",414709
 2023,1,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2023,1,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2023,1,Straordinaria,Industria edile,0
@@ -63,23 +63,23 @@ anno,periodo,tipo,classe,ore
 2023,2,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2023,2,Ordinaria,Estrazione minerali metalliferi e non,0
 2023,2,Ordinaria,Legno,0
-2023,2,Ordinaria,Alimentari,72326
-2023,2,Ordinaria,Metallurgiche,552482
-2023,2,Ordinaria,Meccaniche,962852
-2023,2,Ordinaria,Tessili,641568
-2023,2,Ordinaria,Abbigliamento,84732
-2023,2,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1669942
+2023,2,Ordinaria,Alimentari,72331
+2023,2,Ordinaria,Metallurgiche,552489
+2023,2,Ordinaria,Meccaniche,962866
+2023,2,Ordinaria,Tessili,641577
+2023,2,Ordinaria,Abbigliamento,84737
+2023,2,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1669977
 2023,2,Ordinaria,"Pelli, cuoio e calzature",680
 2023,2,Ordinaria,Lavorazione minerali non metalliferi,0
-2023,2,Ordinaria,"Carta, stampa ed editoria",194754
+2023,2,Ordinaria,"Carta, stampa ed editoria",194761
 2023,2,Ordinaria,Installazione impianti per l'edilizia,7568
-2023,2,Ordinaria,"Energia elettrica, gas e acqua",400
+2023,2,Ordinaria,"Energia elettrica, gas e acqua",408
 2023,2,Ordinaria,Trasporti e comunicazioni,0
 2023,2,Ordinaria,Tabacchicoltura,0
 2023,2,Ordinaria,Servizi,0
-2023,2,Ordinaria,Varie,9060
-2023,2,Ordinaria,Industria edile,86492
-2023,2,Ordinaria,Artigianato edile,23634
+2023,2,Ordinaria,Varie,9061
+2023,2,Ordinaria,Industria edile,86786
+2023,2,Ordinaria,Artigianato edile,23730
 2023,2,Ordinaria,Industria lapidei,188
 2023,2,Ordinaria,Artigianato lapidei,0
 2023,2,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
@@ -87,8 +87,8 @@ anno,periodo,tipo,classe,ore
 2023,2,Straordinaria,Legno,0
 2023,2,Straordinaria,Alimentari,0
 2023,2,Straordinaria,Metallurgiche,0
-2023,2,Straordinaria,Meccaniche,599554
-2023,2,Straordinaria,Tessili,534808
+2023,2,Straordinaria,Meccaniche,599557
+2023,2,Straordinaria,Tessili,534809
 2023,2,Straordinaria,Abbigliamento,16640
 2023,2,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",0
 2023,2,Straordinaria,"Pelli, cuoio e calzature",0
@@ -102,7 +102,7 @@ anno,periodo,tipo,classe,ore
 2023,2,Straordinaria,Varie,0
 2023,2,Straordinaria,Commercio all'ingrosso,0
 2023,2,Straordinaria,Commercio al minuto,91866
-2023,2,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",414708
+2023,2,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",414709
 2023,2,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2023,2,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2023,2,Straordinaria,Industria edile,0
@@ -124,34 +124,34 @@ anno,periodo,tipo,classe,ore
 2023,3,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2023,3,Ordinaria,Estrazione minerali metalliferi e non,0
 2023,3,Ordinaria,Legno,8640
-2023,3,Ordinaria,Alimentari,77906
-2023,3,Ordinaria,Metallurgiche,738610
-2023,3,Ordinaria,Meccaniche,1359310
-2023,3,Ordinaria,Tessili,931428
-2023,3,Ordinaria,Abbigliamento,135126
-2023,3,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",2211300
-2023,3,Ordinaria,"Pelli, cuoio e calzature",6194
+2023,3,Ordinaria,Alimentari,77912
+2023,3,Ordinaria,Metallurgiche,738618
+2023,3,Ordinaria,Meccaniche,1359908
+2023,3,Ordinaria,Tessili,931442
+2023,3,Ordinaria,Abbigliamento,135132
+2023,3,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",2211342
+2023,3,Ordinaria,"Pelli, cuoio e calzature",6195
 2023,3,Ordinaria,Lavorazione minerali non metalliferi,840
-2023,3,Ordinaria,"Carta, stampa ed editoria",295124
+2023,3,Ordinaria,"Carta, stampa ed editoria",295132
 2023,3,Ordinaria,Installazione impianti per l'edilizia,10226
-2023,3,Ordinaria,"Energia elettrica, gas e acqua",830
+2023,3,Ordinaria,"Energia elettrica, gas e acqua",840
 2023,3,Ordinaria,Trasporti e comunicazioni,0
 2023,3,Ordinaria,Tabacchicoltura,0
 2023,3,Ordinaria,Servizi,0
-2023,3,Ordinaria,Varie,9878
-2023,3,Ordinaria,Industria edile,115020
-2023,3,Ordinaria,Artigianato edile,29900
-2023,3,Ordinaria,Industria lapidei,268
+2023,3,Ordinaria,Varie,9880
+2023,3,Ordinaria,Industria edile,115495
+2023,3,Ordinaria,Artigianato edile,30019
+2023,3,Ordinaria,Industria lapidei,269
 2023,3,Ordinaria,Artigianato lapidei,0
 2023,3,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
 2023,3,Straordinaria,Estrazione minerali metalliferi e non,0
 2023,3,Straordinaria,Legno,0
 2023,3,Straordinaria,Alimentari,0
 2023,3,Straordinaria,Metallurgiche,0
-2023,3,Straordinaria,Meccaniche,599554
-2023,3,Straordinaria,Tessili,534808
+2023,3,Straordinaria,Meccaniche,599557
+2023,3,Straordinaria,Tessili,534809
 2023,3,Straordinaria,Abbigliamento,21566
-2023,3,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",85298
+2023,3,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",85299
 2023,3,Straordinaria,"Pelli, cuoio e calzature",0
 2023,3,Straordinaria,Lavorazione minerali non metalliferi,0
 2023,3,Straordinaria,"Carta, stampa ed editoria",0
@@ -163,7 +163,7 @@ anno,periodo,tipo,classe,ore
 2023,3,Straordinaria,Varie,0
 2023,3,Straordinaria,Commercio all'ingrosso,0
 2023,3,Straordinaria,Commercio al minuto,182376
-2023,3,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",458140
+2023,3,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",458142
 2023,3,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2023,3,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2023,3,Straordinaria,Industria edile,0
@@ -185,46 +185,46 @@ anno,periodo,tipo,classe,ore
 2023,4,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2023,4,Ordinaria,Estrazione minerali metalliferi e non,0
 2023,4,Ordinaria,Legno,18040
-2023,4,Ordinaria,Alimentari,120670
-2023,4,Ordinaria,Metallurgiche,983586
-2023,4,Ordinaria,Meccaniche,2122792
-2023,4,Ordinaria,Tessili,1304702
-2023,4,Ordinaria,Abbigliamento,155092
-2023,4,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",3083428
-2023,4,Ordinaria,"Pelli, cuoio e calzature",9194
+2023,4,Ordinaria,Alimentari,120677
+2023,4,Ordinaria,Metallurgiche,983595
+2023,4,Ordinaria,Meccaniche,2123404
+2023,4,Ordinaria,Tessili,1304724
+2023,4,Ordinaria,Abbigliamento,155098
+2023,4,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",3083484
+2023,4,Ordinaria,"Pelli, cuoio e calzature",9195
 2023,4,Ordinaria,Lavorazione minerali non metalliferi,840
-2023,4,Ordinaria,"Carta, stampa ed editoria",465256
+2023,4,Ordinaria,"Carta, stampa ed editoria",465265
 2023,4,Ordinaria,Installazione impianti per l'edilizia,18426
-2023,4,Ordinaria,"Energia elettrica, gas e acqua",1434
+2023,4,Ordinaria,"Energia elettrica, gas e acqua",1464
 2023,4,Ordinaria,Trasporti e comunicazioni,0
 2023,4,Ordinaria,Tabacchicoltura,0
 2023,4,Ordinaria,Servizi,0
-2023,4,Ordinaria,Varie,9878
-2023,4,Ordinaria,Industria edile,155222
-2023,4,Ordinaria,Artigianato edile,45116
-2023,4,Ordinaria,Industria lapidei,426
+2023,4,Ordinaria,Varie,9880
+2023,4,Ordinaria,Industria edile,156109
+2023,4,Ordinaria,Artigianato edile,45317
+2023,4,Ordinaria,Industria lapidei,429
 2023,4,Ordinaria,Artigianato lapidei,0
 2023,4,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
 2023,4,Straordinaria,Estrazione minerali metalliferi e non,0
 2023,4,Straordinaria,Legno,0
 2023,4,Straordinaria,Alimentari,0
 2023,4,Straordinaria,Metallurgiche,0
-2023,4,Straordinaria,Meccaniche,675714
-2023,4,Straordinaria,Tessili,534808
+2023,4,Straordinaria,Meccaniche,675717
+2023,4,Straordinaria,Tessili,534809
 2023,4,Straordinaria,Abbigliamento,21566
-2023,4,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",85298
+2023,4,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",85299
 2023,4,Straordinaria,"Pelli, cuoio e calzature",0
 2023,4,Straordinaria,Lavorazione minerali non metalliferi,0
 2023,4,Straordinaria,"Carta, stampa ed editoria",0
 2023,4,Straordinaria,Installazione impianti per l'edilizia,0
 2023,4,Straordinaria,"Energia elettrica, gas e acqua",0
-2023,4,Straordinaria,Trasporti e comunicazioni,243160
+2023,4,Straordinaria,Trasporti e comunicazioni,243162
 2023,4,Straordinaria,Tabacchicoltura,0
 2023,4,Straordinaria,Servizi,0
 2023,4,Straordinaria,Varie,0
 2023,4,Straordinaria,Commercio all'ingrosso,0
 2023,4,Straordinaria,Commercio al minuto,220886
-2023,4,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",458140
+2023,4,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",458142
 2023,4,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2023,4,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2023,4,Straordinaria,Industria edile,0
@@ -247,22 +247,22 @@ anno,periodo,tipo,classe,ore
 2024,1,Ordinaria,Estrazione minerali metalliferi e non,0
 2024,1,Ordinaria,Legno,0
 2024,1,Ordinaria,Alimentari,53740
-2024,1,Ordinaria,Metallurgiche,412742
-2024,1,Ordinaria,Meccaniche,1212030
-2024,1,Ordinaria,Tessili,476736
-2024,1,Ordinaria,Abbigliamento,40352
-2024,1,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",566086
-2024,1,Ordinaria,"Pelli, cuoio e calzature",34516
+2024,1,Ordinaria,Metallurgiche,412743
+2024,1,Ordinaria,Meccaniche,1212042
+2024,1,Ordinaria,Tessili,476749
+2024,1,Ordinaria,Abbigliamento,40355
+2024,1,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",566102
+2024,1,Ordinaria,"Pelli, cuoio e calzature",34517
 2024,1,Ordinaria,Lavorazione minerali non metalliferi,160
-2024,1,Ordinaria,"Carta, stampa ed editoria",63484
+2024,1,Ordinaria,"Carta, stampa ed editoria",63485
 2024,1,Ordinaria,Installazione impianti per l'edilizia,4632
 2024,1,Ordinaria,"Energia elettrica, gas e acqua",226
 2024,1,Ordinaria,Trasporti e comunicazioni,464
 2024,1,Ordinaria,Tabacchicoltura,0
 2024,1,Ordinaria,Servizi,0
 2024,1,Ordinaria,Varie,0
-2024,1,Ordinaria,Industria edile,49308
-2024,1,Ordinaria,Artigianato edile,15120
+2024,1,Ordinaria,Industria edile,49558
+2024,1,Ordinaria,Artigianato edile,15266
 2024,1,Ordinaria,Industria lapidei,24
 2024,1,Ordinaria,Artigianato lapidei,0
 2024,1,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
@@ -270,7 +270,7 @@ anno,periodo,tipo,classe,ore
 2024,1,Straordinaria,Legno,0
 2024,1,Straordinaria,Alimentari,0
 2024,1,Straordinaria,Metallurgiche,0
-2024,1,Straordinaria,Meccaniche,128206
+2024,1,Straordinaria,Meccaniche,128207
 2024,1,Straordinaria,Tessili,0
 2024,1,Straordinaria,Abbigliamento,0
 2024,1,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",0
@@ -307,31 +307,31 @@ anno,periodo,tipo,classe,ore
 2024,2,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2024,2,Ordinaria,Estrazione minerali metalliferi e non,0
 2024,2,Ordinaria,Legno,14560
-2024,2,Ordinaria,Alimentari,106470
-2024,2,Ordinaria,Metallurgiche,818584
-2024,2,Ordinaria,Meccaniche,2548852
-2024,2,Ordinaria,Tessili,961426
-2024,2,Ordinaria,Abbigliamento,115290
-2024,2,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1365252
-2024,2,Ordinaria,"Pelli, cuoio e calzature",56524
+2024,2,Ordinaria,Alimentari,106473
+2024,2,Ordinaria,Metallurgiche,818587
+2024,2,Ordinaria,Meccaniche,2548871
+2024,2,Ordinaria,Tessili,961450
+2024,2,Ordinaria,Abbigliamento,115296
+2024,2,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1365275
+2024,2,Ordinaria,"Pelli, cuoio e calzature",56526
 2024,2,Ordinaria,Lavorazione minerali non metalliferi,8310
-2024,2,Ordinaria,"Carta, stampa ed editoria",64072
+2024,2,Ordinaria,"Carta, stampa ed editoria",64073
 2024,2,Ordinaria,Installazione impianti per l'edilizia,23060
-2024,2,Ordinaria,"Energia elettrica, gas e acqua",1492
+2024,2,Ordinaria,"Energia elettrica, gas e acqua",1639
 2024,2,Ordinaria,Trasporti e comunicazioni,464
 2024,2,Ordinaria,Tabacchicoltura,0
 2024,2,Ordinaria,Servizi,0
 2024,2,Ordinaria,Varie,2340
-2024,2,Ordinaria,Industria edile,137692
-2024,2,Ordinaria,Artigianato edile,47706
-2024,2,Ordinaria,Industria lapidei,880
+2024,2,Ordinaria,Industria edile,138263
+2024,2,Ordinaria,Artigianato edile,48029
+2024,2,Ordinaria,Industria lapidei,881
 2024,2,Ordinaria,Artigianato lapidei,0
 2024,2,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
 2024,2,Straordinaria,Estrazione minerali metalliferi e non,0
 2024,2,Straordinaria,Legno,0
 2024,2,Straordinaria,Alimentari,0
 2024,2,Straordinaria,Metallurgiche,0
-2024,2,Straordinaria,Meccaniche,882208
+2024,2,Straordinaria,Meccaniche,882211
 2024,2,Straordinaria,Tessili,291956
 2024,2,Straordinaria,Abbigliamento,0
 2024,2,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",0
@@ -368,31 +368,31 @@ anno,periodo,tipo,classe,ore
 2024,3,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2024,3,Ordinaria,Estrazione minerali metalliferi e non,0
 2024,3,Ordinaria,Legno,22080
-2024,3,Ordinaria,Alimentari,109278
-2024,3,Ordinaria,Metallurgiche,1091748
-2024,3,Ordinaria,Meccaniche,3611090
-2024,3,Ordinaria,Tessili,1341830
-2024,3,Ordinaria,Abbigliamento,129100
-2024,3,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1776344
-2024,3,Ordinaria,"Pelli, cuoio e calzature",62704
+2024,3,Ordinaria,Alimentari,109281
+2024,3,Ordinaria,Metallurgiche,1091752
+2024,3,Ordinaria,Meccaniche,3611120
+2024,3,Ordinaria,Tessili,1341864
+2024,3,Ordinaria,Abbigliamento,129107
+2024,3,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1776370
+2024,3,Ordinaria,"Pelli, cuoio e calzature",62706
 2024,3,Ordinaria,Lavorazione minerali non metalliferi,12860
-2024,3,Ordinaria,"Carta, stampa ed editoria",103914
-2024,3,Ordinaria,Installazione impianti per l'edilizia,36600
-2024,3,Ordinaria,"Energia elettrica, gas e acqua",2232
+2024,3,Ordinaria,"Carta, stampa ed editoria",103918
+2024,3,Ordinaria,Installazione impianti per l'edilizia,36736
+2024,3,Ordinaria,"Energia elettrica, gas e acqua",2394
 2024,3,Ordinaria,Trasporti e comunicazioni,1410
 2024,3,Ordinaria,Tabacchicoltura,0
 2024,3,Ordinaria,Servizi,0
-2024,3,Ordinaria,Varie,2924
-2024,3,Ordinaria,Industria edile,210536
-2024,3,Ordinaria,Artigianato edile,67904
-2024,3,Ordinaria,Industria lapidei,1422
+2024,3,Ordinaria,Varie,2925
+2024,3,Ordinaria,Industria edile,211498
+2024,3,Ordinaria,Artigianato edile,68263
+2024,3,Ordinaria,Industria lapidei,1425
 2024,3,Ordinaria,Artigianato lapidei,40
 2024,3,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
 2024,3,Straordinaria,Estrazione minerali metalliferi e non,0
 2024,3,Straordinaria,Legno,0
 2024,3,Straordinaria,Alimentari,0
 2024,3,Straordinaria,Metallurgiche,0
-2024,3,Straordinaria,Meccaniche,986212
+2024,3,Straordinaria,Meccaniche,986215
 2024,3,Straordinaria,Tessili,411272
 2024,3,Straordinaria,Abbigliamento,28000
 2024,3,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",0
@@ -429,34 +429,34 @@ anno,periodo,tipo,classe,ore
 2024,4,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2024,4,Ordinaria,Estrazione minerali metalliferi e non,0
 2024,4,Ordinaria,Legno,33450
-2024,4,Ordinaria,Alimentari,125678
-2024,4,Ordinaria,Metallurgiche,1420658
-2024,4,Ordinaria,Meccaniche,4563088
-2024,4,Ordinaria,Tessili,1680468
-2024,4,Ordinaria,Abbigliamento,199336
-2024,4,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",2304240
-2024,4,Ordinaria,"Pelli, cuoio e calzature",64784
+2024,4,Ordinaria,Alimentari,125681
+2024,4,Ordinaria,Metallurgiche,1420665
+2024,4,Ordinaria,Meccaniche,4563141
+2024,4,Ordinaria,Tessili,1680511
+2024,4,Ordinaria,Abbigliamento,199347
+2024,4,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",2304277
+2024,4,Ordinaria,"Pelli, cuoio e calzature",64786
 2024,4,Ordinaria,Lavorazione minerali non metalliferi,17690
-2024,4,Ordinaria,"Carta, stampa ed editoria",152452
-2024,4,Ordinaria,Installazione impianti per l'edilizia,45652
-2024,4,Ordinaria,"Energia elettrica, gas e acqua",2360
+2024,4,Ordinaria,"Carta, stampa ed editoria",152457
+2024,4,Ordinaria,Installazione impianti per l'edilizia,45788
+2024,4,Ordinaria,"Energia elettrica, gas e acqua",2522
 2024,4,Ordinaria,Trasporti e comunicazioni,2012
 2024,4,Ordinaria,Tabacchicoltura,0
 2024,4,Ordinaria,Servizi,0
-2024,4,Ordinaria,Varie,3392
-2024,4,Ordinaria,Industria edile,272330
-2024,4,Ordinaria,Artigianato edile,93982
-2024,4,Ordinaria,Industria lapidei,1728
+2024,4,Ordinaria,Varie,3393
+2024,4,Ordinaria,Industria edile,273705
+2024,4,Ordinaria,Artigianato edile,94400
+2024,4,Ordinaria,Industria lapidei,1732
 2024,4,Ordinaria,Artigianato lapidei,96
 2024,4,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
 2024,4,Straordinaria,Estrazione minerali metalliferi e non,0
 2024,4,Straordinaria,Legno,0
 2024,4,Straordinaria,Alimentari,0
 2024,4,Straordinaria,Metallurgiche,0
-2024,4,Straordinaria,Meccaniche,1365878
+2024,4,Straordinaria,Meccaniche,1365881
 2024,4,Straordinaria,Tessili,411272
 2024,4,Straordinaria,Abbigliamento,28000
-2024,4,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",264282
+2024,4,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",264283
 2024,4,Straordinaria,"Pelli, cuoio e calzature",0
 2024,4,Straordinaria,Lavorazione minerali non metalliferi,0
 2024,4,Straordinaria,"Carta, stampa ed editoria",576
@@ -467,8 +467,8 @@ anno,periodo,tipo,classe,ore
 2024,4,Straordinaria,Servizi,0
 2024,4,Straordinaria,Varie,0
 2024,4,Straordinaria,Commercio all'ingrosso,0
-2024,4,Straordinaria,Commercio al minuto,89736
-2024,4,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",1532
+2024,4,Straordinaria,Commercio al minuto,89738
+2024,4,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",1533
 2024,4,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2024,4,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2024,4,Straordinaria,Industria edile,0
@@ -490,23 +490,23 @@ anno,periodo,tipo,classe,ore
 2025,1,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2025,1,Ordinaria,Estrazione minerali metalliferi e non,0
 2025,1,Ordinaria,Legno,14456
-2025,1,Ordinaria,Alimentari,24210
-2025,1,Ordinaria,Metallurgiche,523860
-2025,1,Ordinaria,Meccaniche,1354452
-2025,1,Ordinaria,Tessili,491776
-2025,1,Ordinaria,Abbigliamento,30218
-2025,1,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",584090
-2025,1,Ordinaria,"Pelli, cuoio e calzature",10996
+2025,1,Ordinaria,Alimentari,24211
+2025,1,Ordinaria,Metallurgiche,523865
+2025,1,Ordinaria,Meccaniche,1354475
+2025,1,Ordinaria,Tessili,491788
+2025,1,Ordinaria,Abbigliamento,30220
+2025,1,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",584097
+2025,1,Ordinaria,"Pelli, cuoio e calzature",10997
 2025,1,Ordinaria,Lavorazione minerali non metalliferi,3990
-2025,1,Ordinaria,"Carta, stampa ed editoria",19400
+2025,1,Ordinaria,"Carta, stampa ed editoria",19402
 2025,1,Ordinaria,Installazione impianti per l'edilizia,9446
-2025,1,Ordinaria,"Energia elettrica, gas e acqua",528
+2025,1,Ordinaria,"Energia elettrica, gas e acqua",547
 2025,1,Ordinaria,Trasporti e comunicazioni,1038
 2025,1,Ordinaria,Tabacchicoltura,0
 2025,1,Ordinaria,Servizi,0
-2025,1,Ordinaria,Varie,350
-2025,1,Ordinaria,Industria edile,63624
-2025,1,Ordinaria,Artigianato edile,18178
+2025,1,Ordinaria,Varie,351
+2025,1,Ordinaria,Industria edile,64135
+2025,1,Ordinaria,Artigianato edile,18271
 2025,1,Ordinaria,Industria lapidei,40
 2025,1,Ordinaria,Artigianato lapidei,0
 2025,1,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
@@ -529,7 +529,7 @@ anno,periodo,tipo,classe,ore
 2025,1,Straordinaria,Varie,0
 2025,1,Straordinaria,Commercio all'ingrosso,0
 2025,1,Straordinaria,Commercio al minuto,31390
-2025,1,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",546
+2025,1,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",547
 2025,1,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2025,1,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2025,1,Straordinaria,Industria edile,0
@@ -551,23 +551,23 @@ anno,periodo,tipo,classe,ore
 2025,2,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2025,2,Ordinaria,Estrazione minerali metalliferi e non,0
 2025,2,Ordinaria,Legno,18856
-2025,2,Ordinaria,Alimentari,83324
-2025,2,Ordinaria,Metallurgiche,861858
-2025,2,Ordinaria,Meccaniche,2120448
-2025,2,Ordinaria,Tessili,1128358
-2025,2,Ordinaria,Abbigliamento,95838
-2025,2,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1179736
-2025,2,Ordinaria,"Pelli, cuoio e calzature",15880
+2025,2,Ordinaria,Alimentari,83325
+2025,2,Ordinaria,Metallurgiche,861866
+2025,2,Ordinaria,Meccaniche,2120487
+2025,2,Ordinaria,Tessili,1128382
+2025,2,Ordinaria,Abbigliamento,95842
+2025,2,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1179750
+2025,2,Ordinaria,"Pelli, cuoio e calzature",15882
 2025,2,Ordinaria,Lavorazione minerali non metalliferi,12148
-2025,2,Ordinaria,"Carta, stampa ed editoria",77730
-2025,2,Ordinaria,Installazione impianti per l'edilizia,16934
-2025,2,Ordinaria,"Energia elettrica, gas e acqua",578
+2025,2,Ordinaria,"Carta, stampa ed editoria",77733
+2025,2,Ordinaria,Installazione impianti per l'edilizia,16936
+2025,2,Ordinaria,"Energia elettrica, gas e acqua",598
 2025,2,Ordinaria,Trasporti e comunicazioni,1438
 2025,2,Ordinaria,Tabacchicoltura,0
 2025,2,Ordinaria,Servizi,0
-2025,2,Ordinaria,Varie,1544
-2025,2,Ordinaria,Industria edile,128430
-2025,2,Ordinaria,Artigianato edile,46012
+2025,2,Ordinaria,Varie,1546
+2025,2,Ordinaria,Industria edile,129392
+2025,2,Ordinaria,Artigianato edile,46141
 2025,2,Ordinaria,Industria lapidei,376
 2025,2,Ordinaria,Artigianato lapidei,24
 2025,2,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
@@ -576,7 +576,7 @@ anno,periodo,tipo,classe,ore
 2025,2,Straordinaria,Alimentari,0
 2025,2,Straordinaria,Metallurgiche,0
 2025,2,Straordinaria,Meccaniche,573544
-2025,2,Straordinaria,Tessili,439262
+2025,2,Straordinaria,Tessili,439263
 2025,2,Straordinaria,Abbigliamento,47436
 2025,2,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",52232
 2025,2,Straordinaria,"Pelli, cuoio e calzature",0
@@ -590,7 +590,7 @@ anno,periodo,tipo,classe,ore
 2025,2,Straordinaria,Varie,0
 2025,2,Straordinaria,Commercio all'ingrosso,0
 2025,2,Straordinaria,Commercio al minuto,121870
-2025,2,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",546
+2025,2,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",547
 2025,2,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2025,2,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2025,2,Straordinaria,Industria edile,0
@@ -612,23 +612,23 @@ anno,periodo,tipo,classe,ore
 2025,3,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2025,3,Ordinaria,Estrazione minerali metalliferi e non,0
 2025,3,Ordinaria,Legno,18856
-2025,3,Ordinaria,Alimentari,83324
-2025,3,Ordinaria,Metallurgiche,973972
-2025,3,Ordinaria,Meccaniche,2551744
-2025,3,Ordinaria,Tessili,1346634
-2025,3,Ordinaria,Abbigliamento,134322
-2025,3,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1549712
-2025,3,Ordinaria,"Pelli, cuoio e calzature",31880
+2025,3,Ordinaria,Alimentari,83325
+2025,3,Ordinaria,Metallurgiche,973981
+2025,3,Ordinaria,Meccaniche,2551791
+2025,3,Ordinaria,Tessili,1346662
+2025,3,Ordinaria,Abbigliamento,134329
+2025,3,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",1549732
+2025,3,Ordinaria,"Pelli, cuoio e calzature",31882
 2025,3,Ordinaria,Lavorazione minerali non metalliferi,37666
-2025,3,Ordinaria,"Carta, stampa ed editoria",141408
-2025,3,Ordinaria,Installazione impianti per l'edilizia,23430
-2025,3,Ordinaria,"Energia elettrica, gas e acqua",578
+2025,3,Ordinaria,"Carta, stampa ed editoria",141413
+2025,3,Ordinaria,Installazione impianti per l'edilizia,23433
+2025,3,Ordinaria,"Energia elettrica, gas e acqua",598
 2025,3,Ordinaria,Trasporti e comunicazioni,1992
 2025,3,Ordinaria,Tabacchicoltura,0
 2025,3,Ordinaria,Servizi,0
-2025,3,Ordinaria,Varie,3668
-2025,3,Ordinaria,Industria edile,169770
-2025,3,Ordinaria,Artigianato edile,56422
+2025,3,Ordinaria,Varie,3671
+2025,3,Ordinaria,Industria edile,171622
+2025,3,Ordinaria,Artigianato edile,56769
 2025,3,Ordinaria,Industria lapidei,412
 2025,3,Ordinaria,Artigianato lapidei,96
 2025,3,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
@@ -637,9 +637,9 @@ anno,periodo,tipo,classe,ore
 2025,3,Straordinaria,Alimentari,0
 2025,3,Straordinaria,Metallurgiche,0
 2025,3,Straordinaria,Meccaniche,786182
-2025,3,Straordinaria,Tessili,546918
+2025,3,Straordinaria,Tessili,546919
 2025,3,Straordinaria,Abbigliamento,128982
-2025,3,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",253760
+2025,3,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",253762
 2025,3,Straordinaria,"Pelli, cuoio e calzature",0
 2025,3,Straordinaria,Lavorazione minerali non metalliferi,23320
 2025,3,Straordinaria,"Carta, stampa ed editoria",0
@@ -651,7 +651,7 @@ anno,periodo,tipo,classe,ore
 2025,3,Straordinaria,Varie,0
 2025,3,Straordinaria,Commercio all'ingrosso,0
 2025,3,Straordinaria,Commercio al minuto,142174
-2025,3,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",546
+2025,3,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",547
 2025,3,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2025,3,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2025,3,Straordinaria,Industria edile,0
@@ -673,24 +673,24 @@ anno,periodo,tipo,classe,ore
 2025,4,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2025,4,Ordinaria,Estrazione minerali metalliferi e non,0
 2025,4,Ordinaria,Legno,20434
-2025,4,Ordinaria,Alimentari,135484
-2025,4,Ordinaria,Metallurgiche,1212938
-2025,4,Ordinaria,Meccaniche,3956820
-2025,4,Ordinaria,Tessili,1693942
-2025,4,Ordinaria,Abbigliamento,303322
-2025,4,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",2295078
-2025,4,Ordinaria,"Pelli, cuoio e calzature",47766
+2025,4,Ordinaria,Alimentari,135485
+2025,4,Ordinaria,Metallurgiche,1212949
+2025,4,Ordinaria,Meccaniche,3956881
+2025,4,Ordinaria,Tessili,1693981
+2025,4,Ordinaria,Abbigliamento,303333
+2025,4,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",2295104
+2025,4,Ordinaria,"Pelli, cuoio e calzature",47768
 2025,4,Ordinaria,Lavorazione minerali non metalliferi,51428
-2025,4,Ordinaria,"Carta, stampa ed editoria",218230
-2025,4,Ordinaria,Installazione impianti per l'edilizia,29444
-2025,4,Ordinaria,"Energia elettrica, gas e acqua",578
+2025,4,Ordinaria,"Carta, stampa ed editoria",218235
+2025,4,Ordinaria,Installazione impianti per l'edilizia,29449
+2025,4,Ordinaria,"Energia elettrica, gas e acqua",598
 2025,4,Ordinaria,Trasporti e comunicazioni,2146
 2025,4,Ordinaria,Tabacchicoltura,0
 2025,4,Ordinaria,Servizi,0
-2025,4,Ordinaria,Varie,3732
-2025,4,Ordinaria,Industria edile,211188
-2025,4,Ordinaria,Artigianato edile,70408
-2025,4,Ordinaria,Industria lapidei,632
+2025,4,Ordinaria,Varie,3735
+2025,4,Ordinaria,Industria edile,213900
+2025,4,Ordinaria,Artigianato edile,71056
+2025,4,Ordinaria,Industria lapidei,633
 2025,4,Ordinaria,Artigianato lapidei,152
 2025,4,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
 2025,4,Straordinaria,Estrazione minerali metalliferi e non,0
@@ -698,9 +698,9 @@ anno,periodo,tipo,classe,ore
 2025,4,Straordinaria,Alimentari,0
 2025,4,Straordinaria,Metallurgiche,12264
 2025,4,Straordinaria,Meccaniche,2536294
-2025,4,Straordinaria,Tessili,546918
+2025,4,Straordinaria,Tessili,546919
 2025,4,Straordinaria,Abbigliamento,128982
-2025,4,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",271040
+2025,4,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",271042
 2025,4,Straordinaria,"Pelli, cuoio e calzature",0
 2025,4,Straordinaria,Lavorazione minerali non metalliferi,23320
 2025,4,Straordinaria,"Carta, stampa ed editoria",0
@@ -709,10 +709,10 @@ anno,periodo,tipo,classe,ore
 2025,4,Straordinaria,Trasporti e comunicazioni,35338
 2025,4,Straordinaria,Tabacchicoltura,0
 2025,4,Straordinaria,Servizi,0
-2025,4,Straordinaria,Varie,82560
+2025,4,Straordinaria,Varie,2256
 2025,4,Straordinaria,Commercio all'ingrosso,0
 2025,4,Straordinaria,Commercio al minuto,142174
-2025,4,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",546
+2025,4,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",547
 2025,4,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2025,4,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
 2025,4,Straordinaria,Industria edile,0
@@ -735,22 +735,22 @@ anno,periodo,tipo,classe,ore
 2026,1,Ordinaria,Estrazione minerali metalliferi e non,0
 2026,1,Ordinaria,Legno,6448
 2026,1,Ordinaria,Alimentari,16400
-2026,1,Ordinaria,Metallurgiche,153454
-2026,1,Ordinaria,Meccaniche,788244
-2026,1,Ordinaria,Tessili,336244
+2026,1,Ordinaria,Metallurgiche,153456
+2026,1,Ordinaria,Meccaniche,788253
+2026,1,Ordinaria,Tessili,336251
 2026,1,Ordinaria,Abbigliamento,24926
-2026,1,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",374594
-2026,1,Ordinaria,"Pelli, cuoio e calzature",42532
+2026,1,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",374597
+2026,1,Ordinaria,"Pelli, cuoio e calzature",42533
 2026,1,Ordinaria,Lavorazione minerali non metalliferi,0
-2026,1,Ordinaria,"Carta, stampa ed editoria",98954
-2026,1,Ordinaria,Installazione impianti per l'edilizia,10650
+2026,1,Ordinaria,"Carta, stampa ed editoria",98956
+2026,1,Ordinaria,Installazione impianti per l'edilizia,10651
 2026,1,Ordinaria,"Energia elettrica, gas e acqua",0
 2026,1,Ordinaria,Trasporti e comunicazioni,136
 2026,1,Ordinaria,Tabacchicoltura,0
 2026,1,Ordinaria,Servizi,0
 2026,1,Ordinaria,Varie,0
-2026,1,Ordinaria,Industria edile,78660
-2026,1,Ordinaria,Artigianato edile,13386
+2026,1,Ordinaria,Industria edile,80584
+2026,1,Ordinaria,Artigianato edile,13701
 2026,1,Ordinaria,Industria lapidei,1044
 2026,1,Ordinaria,Artigianato lapidei,112
 2026,1,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
@@ -758,10 +758,10 @@ anno,periodo,tipo,classe,ore
 2026,1,Straordinaria,Legno,0
 2026,1,Straordinaria,Alimentari,0
 2026,1,Straordinaria,Metallurgiche,15336
-2026,1,Straordinaria,Meccaniche,6816472
+2026,1,Straordinaria,Meccaniche,6816473
 2026,1,Straordinaria,Tessili,8436
 2026,1,Straordinaria,Abbigliamento,0
-2026,1,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",149650
+2026,1,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",149651
 2026,1,Straordinaria,"Pelli, cuoio e calzature",0
 2026,1,Straordinaria,Lavorazione minerali non metalliferi,0
 2026,1,Straordinaria,"Carta, stampa ed editoria",0
@@ -795,34 +795,34 @@ anno,periodo,tipo,classe,ore
 2026,2,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
 2026,2,Ordinaria,Estrazione minerali metalliferi e non,3640
 2026,2,Ordinaria,Legno,12496
-2026,2,Ordinaria,Alimentari,94444
-2026,2,Ordinaria,Metallurgiche,336992
-2026,2,Ordinaria,Meccaniche,1367174
-2026,2,Ordinaria,Tessili,837210
-2026,2,Ordinaria,Abbigliamento,193344
-2026,2,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",665184
-2026,2,Ordinaria,"Pelli, cuoio e calzature",85816
+2026,2,Ordinaria,Alimentari,94447
+2026,2,Ordinaria,Metallurgiche,336997
+2026,2,Ordinaria,Meccaniche,1367187
+2026,2,Ordinaria,Tessili,837289
+2026,2,Ordinaria,Abbigliamento,193347
+2026,2,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",665191
+2026,2,Ordinaria,"Pelli, cuoio e calzature",85818
 2026,2,Ordinaria,Lavorazione minerali non metalliferi,16214
-2026,2,Ordinaria,"Carta, stampa ed editoria",130046
-2026,2,Ordinaria,Installazione impianti per l'edilizia,26078
+2026,2,Ordinaria,"Carta, stampa ed editoria",130050
+2026,2,Ordinaria,Installazione impianti per l'edilizia,26085
 2026,2,Ordinaria,"Energia elettrica, gas e acqua",0
 2026,2,Ordinaria,Trasporti e comunicazioni,584
 2026,2,Ordinaria,Tabacchicoltura,0
 2026,2,Ordinaria,Servizi,0
 2026,2,Ordinaria,Varie,0
-2026,2,Ordinaria,Industria edile,119784
-2026,2,Ordinaria,Artigianato edile,25300
-2026,2,Ordinaria,Industria lapidei,2112
+2026,2,Ordinaria,Industria edile,122261
+2026,2,Ordinaria,Artigianato edile,25976
+2026,2,Ordinaria,Industria lapidei,2128
 2026,2,Ordinaria,Artigianato lapidei,144
 2026,2,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
 2026,2,Straordinaria,Estrazione minerali metalliferi e non,0
 2026,2,Straordinaria,Legno,0
 2026,2,Straordinaria,Alimentari,0
-2026,2,Straordinaria,Metallurgiche,41624
-2026,2,Straordinaria,Meccaniche,7020546
+2026,2,Straordinaria,Metallurgiche,41625
+2026,2,Straordinaria,Meccaniche,7020548
 2026,2,Straordinaria,Tessili,8436
 2026,2,Straordinaria,Abbigliamento,0
-2026,2,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",303348
+2026,2,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",303350
 2026,2,Straordinaria,"Pelli, cuoio e calzature",0
 2026,2,Straordinaria,Lavorazione minerali non metalliferi,0
 2026,2,Straordinaria,"Carta, stampa ed editoria",1944
@@ -833,7 +833,7 @@ anno,periodo,tipo,classe,ore
 2026,2,Straordinaria,Servizi,0
 2026,2,Straordinaria,Varie,0
 2026,2,Straordinaria,Commercio all'ingrosso,0
-2026,2,Straordinaria,Commercio al minuto,7250
+2026,2,Straordinaria,Commercio al minuto,7251
 2026,2,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",0
 2026,2,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2026,2,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
@@ -853,3 +853,64 @@ anno,periodo,tipo,classe,ore
 2026,2,Deroga,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
 2026,2,Deroga,"Alberghi, pubblici esercizi e attivita' similari",0
 2026,2,Deroga,Altro,0
+2026,3,Ordinaria,Attivita' economiche connesse con l'agricoltura,0
+2026,3,Ordinaria,Estrazione minerali metalliferi e non,3640
+2026,3,Ordinaria,Legno,12496
+2026,3,Ordinaria,Alimentari,96045
+2026,3,Ordinaria,Metallurgiche,423594
+2026,3,Ordinaria,Meccaniche,1908669
+2026,3,Ordinaria,Tessili,1077534
+2026,3,Ordinaria,Abbigliamento,216038
+2026,3,Ordinaria,"Chimica, petrolchimica, gomma e materie plastiche",846918
+2026,3,Ordinaria,"Pelli, cuoio e calzature",92286
+2026,3,Ordinaria,Lavorazione minerali non metalliferi,37564
+2026,3,Ordinaria,"Carta, stampa ed editoria",150283
+2026,3,Ordinaria,Installazione impianti per l'edilizia,29689
+2026,3,Ordinaria,"Energia elettrica, gas e acqua",0
+2026,3,Ordinaria,Trasporti e comunicazioni,1224
+2026,3,Ordinaria,Tabacchicoltura,0
+2026,3,Ordinaria,Servizi,0
+2026,3,Ordinaria,Varie,2056
+2026,3,Ordinaria,Industria edile,161821
+2026,3,Ordinaria,Artigianato edile,38374
+2026,3,Ordinaria,Industria lapidei,2438
+2026,3,Ordinaria,Artigianato lapidei,160
+2026,3,Straordinaria,Attivita' economiche connesse con l'agricoltura,0
+2026,3,Straordinaria,Estrazione minerali metalliferi e non,0
+2026,3,Straordinaria,Legno,0
+2026,3,Straordinaria,Alimentari,0
+2026,3,Straordinaria,Metallurgiche,41625
+2026,3,Straordinaria,Meccaniche,7775324
+2026,3,Straordinaria,Tessili,372802
+2026,3,Straordinaria,Abbigliamento,47628
+2026,3,Straordinaria,"Chimica, petrolchimica, gomma e materie plastiche",409343
+2026,3,Straordinaria,"Pelli, cuoio e calzature",0
+2026,3,Straordinaria,Lavorazione minerali non metalliferi,0
+2026,3,Straordinaria,"Carta, stampa ed editoria",1944
+2026,3,Straordinaria,Installazione impianti per l'edilizia,0
+2026,3,Straordinaria,"Energia elettrica, gas e acqua",0
+2026,3,Straordinaria,Trasporti e comunicazioni,0
+2026,3,Straordinaria,Tabacchicoltura,0
+2026,3,Straordinaria,Servizi,0
+2026,3,Straordinaria,Varie,0
+2026,3,Straordinaria,Commercio all'ingrosso,0
+2026,3,Straordinaria,Commercio al minuto,10419
+2026,3,Straordinaria,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",0
+2026,3,Straordinaria,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
+2026,3,Straordinaria,"Alberghi, pubblici esercizi e attivita' similari",0
+2026,3,Straordinaria,Industria edile,0
+2026,3,Straordinaria,Industria lapidei,0
+2026,3,Straordinaria,Altro,0
+2026,3,Deroga,Alimentari,0
+2026,3,Deroga,Metallurgiche,0
+2026,3,Deroga,Meccaniche,0
+2026,3,Deroga,"Carta, stampa ed editoria",0
+2026,3,Deroga,Trasporti e comunicazioni,0
+2026,3,Deroga,Servizi,0
+2026,3,Deroga,Varie,0
+2026,3,Deroga,Commercio all'ingrosso,0
+2026,3,Deroga,Commercio al minuto,0
+2026,3,Deroga,"Attivita' varie (Professionisti, artisti, scuole e istituti privati di istruzione, istituti di vigilanza, case di cura private",0
+2026,3,Deroga,"Intermediari (Agenzie viaggio, immobiliari, di brokeraggio, magazzini di custodia conto terzi)",0
+2026,3,Deroga,"Alberghi, pubblici esercizi e attivita' similari",0
+2026,3,Deroga,Altro,0
