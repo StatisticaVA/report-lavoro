@@ -252,11 +252,11 @@ def controlla_coerenza(territori, classi, mensile, anni):
             if m <= 3 * q:
                 mes[(a, q, t)] = mes.get((a, q, t), 0) + v
     for k, v in var.items():
-if k in cls and abs(cls[k] - v) > 10:
-         raise Problema("anomalia", f"Varese {k[2]} {k[0]} trimestre {k[1]}: la somma delle classi ({cls[k]}) non è uguale al dato provinciale ({v})")
-     # i mesi mancanti dell'anno non sono un problema: si confronta solo se ci sono tutti i mesi del trimestre
-     if len({m for a, m, t, _ in mensile if a == k[0] and t == k[2] and m <= 3 * k[1]}) == 3 * k[1] and abs(mes[k] - v) > 10:
-         raise Problema("anomalia", f"Varese {k[2]} {k[0]} trimestre {k[1]}: la somma dei mesi ({mes[k]}) non è uguale al dato cumulato ({v})")
+        if k in cls and abs(cls[k] - v) > 10:
+            raise Problema("anomalia", f"Varese {k[2]} {k[0]} trimestre {k[1]}: la somma delle classi ({cls[k]}) non è uguale al dato provinciale ({v})")
+        # i mesi mancanti dell'anno non sono un problema: si confronta solo se ci sono tutti i mesi del trimestre
+        if len({m for a, m, t, _ in mensile if a == k[0] and t == k[2] and m <= 3 * k[1]}) == 3 * k[1] and abs(mes[k] - v) > 10:
+            raise Problema("anomalia", f"Varese {k[2]} {k[0]} trimestre {k[1]}: la somma dei mesi ({mes[k]}) non è uguale al dato cumulato ({v})")
     ita = {(a, q, t): v for a, q, t, p, v in territori if p == "Italia"}
     lom = {(a, q, t): v for a, q, t, p, v in territori if p == "Lombardia"}
     for k, v in lom.items():
